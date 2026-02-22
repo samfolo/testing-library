@@ -17,6 +17,6 @@
   },
   "homepage": "https://github.com/samfolo/testing-library#readme",
   "dependencies": {
-    "jasmine": "^3.5.0"
+    "jasmine": "^3.6.1"
   }
 }
